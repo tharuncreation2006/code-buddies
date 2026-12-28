@@ -1,0 +1,168 @@
+.scene-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  background: radial-gradient(circle at 50% 25%, #0c1b30 0%, #050a12 80%);
+  overflow: hidden;
+}
+
+.scene-hud-top {
+  position: absolute;
+  top: 12px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  z-index: 5;
+}
+
+.scene-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(10, 18, 32, 0.86);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #cbd5e1;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.scene-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #34d399;
+}
+
+.scene-dot.pulsing {
+  background: #22d3ee;
+  box-shadow: 0 0 10px #22d3ee;
+}
+
+.scene-reset-btn {
+  pointer-events: auto;
+  padding: 6px 12px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.88);
+  border: 1px solid #334155;
+  color: #e2e8f0;
+  font-size: 11px;
+  font-weight: 500;
+}
+
+.scene-reset-btn:hover {
+  border-color: #22d3ee;
+  color: #67e8f9;
+}
+
+.scene-hud-bottom {
+  position: absolute;
+  bottom: 10px;
+  left: 14px;
+  pointer-events: none;
+  color: #94a3b8;
+  font-size: 11px;
+  background: rgba(5, 10, 18, 0.72);
+  padding: 4px 10px;
+  border-radius: 6px;
+}
+
+.monitor-card {
+  width: 248px;
+  height: 152px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: left;
+  background: rgba(6, 16, 30, 0.94);
+  border: 1.5px solid color-mix(in oklab, var(--monitor-accent) 55%, transparent);
+  border-radius: 10px;
+  padding: 12px;
+  color: #e2e8f0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.monitor-card.monitor-wide {
+  width: 280px;
+  height: 92px;
+  padding: 10px 12px;
+}
+
+.monitor-card:hover,
+.monitor-card.is-active {
+  border-color: var(--monitor-accent);
+  box-shadow: 0 0 18px color-mix(in oklab, var(--monitor-accent) 30%, transparent);
+}
+
+.monitor-card.is-working {
+  border-color: #22d3ee;
+}
+
+.monitor-card-head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--monitor-accent);
+}
+
+.monitor-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--monitor-accent);
+  flex-shrink: 0;
+}
+
+.monitor-title {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.monitor-badge {
+  font-size: 9px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  color: #cbd5e1;
+}
+
+.monitor-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 6px;
+}
+
+.monitor-line {
+  font-size: 10px;
+  color: #cbd5e1;
+  background: rgba(15, 28, 48, 0.78);
+  padding: 4px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.primitive-tag {
+  background: rgba(8, 15, 28, 0.9);
+  border: 1px solid #38bdf8;
+  color: #e2e8f0;
+  font-size: 10px;
+  padding: 2px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
